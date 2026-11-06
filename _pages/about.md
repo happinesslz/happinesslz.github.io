@@ -44,7 +44,7 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 - **Sep 2026:** 🚀 [PanoVLN](#panovln) is released, exploring effective panoramic vision-and-language navigation.
 - **Sep 2026:** 🎉 Six papers are accepted by **NeurIPS 2026**: [StreamPI](#streampi), [Read It Back / SpectraReward](#spectrareward) (**Spotlight ✨**), [EO-WM](#eowm), [FlowR2A](#flowr2a), [FASTER](#faster), and [SRL-MPC](#srlmpc).
 - **Early Sep 2026:** 🎉 Invited to serve as an **Area Chair (AC)** for **ICLR 2027**.
-- **Aug 2026:** 🚀 [StreamPI](https://happinesslz.github.io/projects/StreamPI/) and [SRL-MPC](https://hanruihua.github.io/srl_mpc_project/) are released.
+- **Aug 2026:** 🚀 [StreamPI](https://hku-sail.github.io/StreamPI/) and [SRL-MPC](https://hanruihua.github.io/srl_mpc_project/) are released.
 - **Jul 2026:** 🚀 [Read It Back / SpectraReward](https://huangrh99.github.io/projects/SpectraReward/) is released.
 - **Jul 2026:** 🚀 [ACE-Brain-0.5](#ace-brain-05) is released.
 - **Jun 2026:** 🎉 [Visual Spatial Tuning](#visual-spatial-tuning) is accepted by **ECCV 2026**.
@@ -128,7 +128,7 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
     <div class='paper-title'><a href="https://arxiv.org/abs/2608.26067">StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models</a></div>
     <div class='paper-authors'><strong>Zhe Liu*</strong>, Jinghua Hou*, Yuxiang Lu, Zhenya Yang, Xianzhe Fan, Junwei Luo, Junyi Li, Ruihua Han, Zhi Hou, Hengshuang Zhao<sup title="Corresponding author">✉</sup></div>
     <div class='paper-venue'><strong>Neural Information Processing Systems (NeurIPS), 2026</strong>.</div>
-    <div class='paper-links'><a href="https://happinesslz.github.io/projects/StreamPI/">[Project]</a><a href="https://arxiv.org/abs/2608.26067">[Paper]</a><a href="https://github.com/hku-sail/StreamPI">[Code]</a></div>
+    <div class='paper-links'><a href="https://hku-sail.github.io/StreamPI/">[Project]</a><a href="https://arxiv.org/abs/2608.26067">[Paper]</a><a href="https://github.com/hku-sail/StreamPI">[Code]</a></div>
     <div class="paper-topics" aria-label="Research areas"><span>Embodied Foundation Models &amp; VLA</span></div>
   </div>
 </div>
