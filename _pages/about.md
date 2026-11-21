@@ -37,6 +37,7 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
+- **Nov 2026:** 🎉 [UniLION](#unilion) is accepted by **TPAMI 2026**.
 - **Oct 2026:** 🚀 [TILDE](#tilde) is released, transferring embodied foundation model capabilities to robot policies through teacher-in-the-loop distillation and autonomous recovery-data collection.
 - **Oct 2026:** 🚀 [VeriVLA](#verivla) is released, using latent world models for adaptive test-time verification of flow-based VLA actions.
 - **Oct 2026:** 🚀 [Atomic-WAM](#atomic-wam) is released, connecting task reasoning to robotic action through execution-grounded atomic-motion descriptions.
@@ -333,12 +334,12 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
 
 <div class="paper-box" id="unilion" data-topics="reasoning representation" data-date-order="20">
   <div class='paper-box-image'>
-    <div class="paper-image-frame"><div class="badge">arXiv 2025</div><img src='images/UniLION.png' alt="UniLION" loading="lazy"></div>
+    <div class="paper-image-frame"><div class="badge">TPAMI 2026</div><img src='images/UniLION.png' alt="UniLION" loading="lazy"></div>
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'><a href="https://arxiv.org/abs/2511.01768">UniLION: Towards Unified Autonomous Driving Model with Linear Group RNNs</a></div>
     <div class='paper-authors'><strong>Zhe Liu</strong>, Jinghua Hou, Xiaoqing Ye, Jingdong Wang, Hengshuang Zhao<sup title="Corresponding author">✉</sup>, Xiang Bai<sup title="Corresponding author">✉</sup></div>
-    <div class='paper-venue'>arXiv preprint, 2025.</div>
+    <div class='paper-venue'><strong>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026</strong>.</div>
     <div class='paper-links'><a href="https://github.com/happinesslz/UniLION">[Project]</a><a href="https://arxiv.org/abs/2511.01768">[Paper]</a><a href="https://github.com/happinesslz/UniLION">[Code]</a></div>
     <div class="paper-topics" aria-label="Research areas"><span>Embodied Reasoning &amp; Planning</span><span>3D/4D &amp; Multimodal Representation Learning</span></div>
   </div>
