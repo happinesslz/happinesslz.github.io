@@ -38,6 +38,7 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
 - **Nov 2026:** 🎉 [UniLION](#unilion) is accepted by **TPAMI 2026**.
+- **Nov 2026:** 🚀 [EgoLAM](#egolam) is released, learning latent actions from egocentric video with hand-motion supervision and separate head-motion conditioning.
 - **Oct 2026:** 🚀 [TILDE](#tilde) is released, transferring embodied foundation model capabilities to robot policies through teacher-in-the-loop distillation and autonomous recovery-data collection.
 - **Oct 2026:** 🚀 [VeriVLA](#verivla) is released, using latent world models for adaptive test-time verification of flow-based VLA actions.
 - **Oct 2026:** 🚀 [Atomic-WAM](#atomic-wam) is released, connecting task reasoning to robotic action through execution-grounded atomic-motion descriptions.
@@ -104,9 +105,22 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
 
   <section class="publication-group" data-topic="foundation" aria-labelledby="pub-topic-foundation">
     <header class="publication-group-heading">
-      <h2 id="pub-topic-foundation">Embodied Foundation Models &amp; VLA <span class="publication-group-count">7 papers</span></h2>
+      <h2 id="pub-topic-foundation">Embodied Foundation Models &amp; VLA <span class="publication-group-count">8 papers</span></h2>
       <p>General-purpose embodied intelligence through VLA policies, cross-embodiment learning, and multimodal foundation model training and alignment.</p>
     </header>
+
+<div class="paper-box" id="egolam" data-topics="foundation representation" data-date-order="-2">
+  <div class='paper-box-image'>
+    <div class="paper-image-frame"><div class="badge">arXiv 2026</div><img src='images/egolam.png' alt="EgoLAM framework for learning latent actions with hand-motion supervision and separate head-motion conditioning" loading="lazy"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'><a href="https://arxiv.org/abs/2611.27290">EgoLAM: Learning Latent Actions from Hand and Head Motion</a></div>
+    <div class='paper-authors'>Ziyi Ding*, Yiwei Wang*, Zhongxing Wei, Xianxin Lai, Yechi Liu, Xiaodi Huang, Jinghua Hou, Xiaoquan Sun, Haijier Chen, <strong>Zhe Liu</strong>, Yinan Chen, Junqiao Zhao<sup title="Corresponding author">✉</sup>, Xiao-Ping Zhang<sup title="Corresponding author">✉</sup>, Jiayu Chen<sup title="Corresponding author">✉</sup></div>
+    <div class='paper-venue'>arXiv preprint, 2026.</div>
+    <div class='paper-links'><a href="https://dzyy123.github.io/EgoLAM-Pages/">[Project]</a><a href="https://arxiv.org/abs/2611.27290">[Paper]</a><a href="https://github.com/Dzyy123/EgoLAM">[Code]</a></div>
+    <div class="paper-topics" aria-label="Research areas"><span>Embodied Foundation Models &amp; VLA</span><span>3D/4D &amp; Multimodal Representation Learning</span></div>
+  </div>
+</div>
 
 <div class="paper-box" id="tilde" data-topics="foundation" data-date-order="-1">
   <div class='paper-box-image'>
