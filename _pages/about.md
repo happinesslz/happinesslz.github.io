@@ -37,6 +37,7 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
+- **Dec 2026:** 🚀 [SdLIP](#sdlip) is released, using separate token sets for semantic and spatial learning within a single vision encoder.
 - **Nov 2026:** 🎉 [UniLION](#unilion) is accepted by **TPAMI 2026**.
 - **Nov 2026:** 🚀 [EgoLAM](#egolam) is released, learning latent actions from egocentric video with hand-motion supervision and separate head-motion conditioning.
 - **Oct 2026:** 🚀 [TILDE](#tilde) is released, transferring embodied foundation model capabilities to robot policies through teacher-in-the-loop distillation and autonomous recovery-data collection.
@@ -410,9 +411,22 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
 
   <section class="publication-group" data-topic="representation" aria-labelledby="pub-topic-representation">
     <header class="publication-group-heading">
-      <h2 id="pub-topic-representation">3D/4D &amp; Multimodal Representation Learning <span class="publication-group-count">19 papers</span></h2>
+      <h2 id="pub-topic-representation">3D/4D &amp; Multimodal Representation Learning <span class="publication-group-count">20 papers</span></h2>
       <p>Learning spatial, spatiotemporal, and cross-modal representations for scene understanding and embodied intelligence.</p>
     </header>
+
+<div class="paper-box" id="sdlip" data-topics="representation foundation" data-date-order="-3">
+  <div class='paper-box-image'>
+    <div class="paper-image-frame"><div class="badge">arXiv 2026</div><img src='images/sdlip.png' alt="SdLIP framework with composer tokens for semantic alignment and patch tokens for spatial alignment" loading="lazy"></div>
+  </div>
+  <div class='paper-box-text'>
+    <div class='paper-title'><a href="https://arxiv.org/abs/2612.02243">What and Where: Side-Decoupled Language-Image Pre-Training</a></div>
+    <div class='paper-authors'>Jinghua Hou, <strong>Zhe Liu†</strong>, Yuxiang Lu, Zhenya Yang, Hengshuang Zhao<sup title="Corresponding author">✉</sup></div>
+    <div class='paper-venue'>arXiv preprint, 2026.</div>
+    <div class='paper-links'><a href="https://almoonysl.github.io/projects/sdlip/">[Project]</a><a href="https://arxiv.org/abs/2612.02243">[Paper]</a><a href="https://github.com/hku-sail/SdLIP">[Code]</a><a href="https://huggingface.co/collections/almoonysl/sdlip">[Models]</a></div>
+    <div class="paper-topics" aria-label="Research areas"><span>3D/4D &amp; Multimodal Representation Learning</span><span>Embodied Foundation Models &amp; VLA</span></div>
+  </div>
+</div>
 
 <div class="paper-box" id="geoteacher" data-topics="representation" data-date-order="18">
   <div class='paper-box-image'>
