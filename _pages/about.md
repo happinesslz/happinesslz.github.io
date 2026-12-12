@@ -56,13 +56,21 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 - **May 2026:** [MCNav](#mcnav) and [AlphaGRPO](#alphagrpo) are released.
 - **Mar 2026:** [FASTER](#faster) and [ACE-Brain-0](#ace-brain-0) are released.
 - **Feb 2026:** 🎉 [DrivePI](#drivepi) and [GenieDrive](#geniedrive) are accepted by **CVPR 2026**.
+- **Jan 2026:** 🎉 [GeoTeacher](#geoteacher) is accepted by **ICRA 2026**.
 - **Dec 2025:** [DrivePI](#drivepi) and [GenieDrive](#geniedrive) are released.
 - **Nov 2025:** [UniLION](#unilion) and [Visual Spatial Tuning](#visual-spatial-tuning) are released.
 - **Nov 2025:** Invited to give a talk at Huawei Yinwang Intelligent Technology, with over 100 researchers attending.
+- **Sep 2025:** 🎉 [AVS-Net](https://doi.org/10.1016/j.neucom.2025.130533) appears in **Neurocomputing**.
+- **Jun 2025:** 🎉 [HybridTM](#hybridtm) is accepted by **IROS 2025** for an oral presentation.
+- **Jun 2025:** 🎉 [DAC](#dac) is accepted by **ICCV 2025**.
+- **Mar 2025:** 🎉 [An Empirical Study of Ground Segmentation for 3-D Object Detection](https://doi.org/10.1109/TITS.2025.3532436) appears in **IEEE TITS**.
+- **Dec 2024:** 🎉 [FBMNet](#fbmnet) appears in **IEEE TITS**.
 - **Sep 2024:** 🎉 [LION](#lion) is accepted by **NeurIPS 2024**.
 - **Jul 2024:** 🎉 [SEED](#seed) and [OPEN](#open) are accepted by **ECCV 2024**.
 - **Sep 2023:** 🎉 [QTNet](#qtnet) is accepted by **NeurIPS 2023**.
+- **Jan 2023:** 🎉 [DDS3D](#dds3d) is accepted by **ICRA 2023**.
 - **Nov 2022:** 🎉 [StereoDistill](#stereodistill) is accepted by **AAAI 2023** and [EPNet++](#epnet-plus-plus) is accepted by **TPAMI**.
+- **Jul 2020:** 🎉 [EPNet](#epnet) is accepted by **ECCV 2020**.
 - **Nov 2019:** 🎉 [TANet](#tanet) is accepted by **AAAI 2020** as an oral presentation.
 
 </div>
