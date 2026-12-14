@@ -77,7 +77,7 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 
 # Publications
 
-My papers have appeared in venues including **TPAMI**, **TIP**, **CVPR**, **ICCV**, **ECCV**, **NeurIPS**, **ICML**, **AAAI**, **IROS**, **TITS**, and **ICRA**. As of December 1, 2026, [Google Scholar](https://scholar.google.com/citations?hl=en&user=yprv7EsAAAAJ&view_op=list_works&sortby=pubdate) lists 45 works and reports 2,753 citations, an h-index of 19, and an i10-index of 24.
+My papers have appeared in venues including **TPAMI**, **TIP**, **CVPR**, **ICCV**, **ECCV**, **NeurIPS**, **ICML**, **AAAI**, **IROS**, **TITS**, and **ICRA**. As of December 14, 2026, [Google Scholar](https://scholar.google.com/citations?hl=en&user=yprv7EsAAAAJ&view_op=list_works&sortby=pubdate) lists 46 works and reports 2,823 citations, an h-index of 20, and an i10-index of 25.
 
 Selected publications and recent arXiv preprints are listed below. [Full publication list on Google Scholar](https://scholar.google.com/citations?hl=en&user=yprv7EsAAAAJ&view_op=list_works&sortby=pubdate).
 
