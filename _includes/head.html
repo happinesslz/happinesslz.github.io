@@ -11,8 +11,10 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}{% if page.homepage %}?v={{ site.time | date: '%s' }}{% endif %}">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/custom.css">
 
 <meta http-equiv="cleartype" content="on">
-{% unless page.homepage %}<base target="_blank">{% endunless %}
+<head>
+  <base target="_blank">
+</head>
