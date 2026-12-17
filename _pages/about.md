@@ -21,10 +21,6 @@ I have **eight years of experience in autonomous driving** and **two years in em
   <div><strong>Efficient Inference</strong><br>Real-time execution, adaptive test-time computation, and action verification.</div>
 </div>
 
-**Job Market:** I am open to private conversations about research and technical leadership opportunities in embodied AI and multimodal foundation models, particularly those involving research direction, core team building, and real-world deployment.
-
-I am also interested in faculty positions at universities, where I can build an independent research group in Physical AI, mentor students, and contribute to teaching in AI and robotics. Please feel free to reach out at [happinesslzcq@gmail.com](mailto:happinesslzcq@gmail.com).
-
 ## Academic Qualifications
 
 <ul class="experience-list" role="list">
@@ -76,6 +72,12 @@ I am also interested in faculty positions at universities, where I can build an 
     </div>
   </li>
 </ul>
+
+---
+
+**Job Market:** I am open to private conversations about research and technical leadership opportunities in embodied AI and multimodal foundation models, particularly those involving research direction, core team building, and real-world deployment.
+
+I am also interested in faculty positions at universities, where I can build an independent research group in Physical AI, mentor students, and contribute to teaching in AI and robotics. Please feel free to reach out at [happinesslzcq@gmail.com](mailto:happinesslzcq@gmail.com).
 
 # Research Vision
 
