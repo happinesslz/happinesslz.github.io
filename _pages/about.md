@@ -91,6 +91,7 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
+- **Dec 2026:** 🎉 Six of our papers have been accepted to **ICLR 2027** — [Metis](#metis), DreamChaser, [MCNav](#mcnav), MemAff, [IR-SIM](#ir-sim), and PhysDrive.
 - **Dec 2026:** 🚀 [SdLIP](#sdlip) is released, using separate token sets for semantic and spatial learning within a single vision encoder.
 - **Nov 2026:** 🎉 [UniLION](#unilion) is accepted by **TPAMI 2026**.
 - **Nov 2026:** 🚀 [EgoLAM](#egolam) is released, learning latent actions from egocentric video with hand-motion supervision and separate head-motion conditioning.
@@ -312,12 +313,12 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
 
 <div class="paper-box" id="metis" data-topics="world reasoning efficient" data-date-order="11">
   <div class='paper-box-image'>
-    <div class="paper-image-frame"><div class="badge">arXiv 2026</div><img src='images/metis.png' alt="Metis architecture" loading="lazy"></div>
+    <div class="paper-image-frame"><div class="badge">ICLR 2027</div><img src='images/metis.png' alt="Metis architecture" loading="lazy"></div>
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'><a href="https://arxiv.org/abs/2606.15869">Metis: A Generalizable and Efficient World-Action Model for Autonomous Driving and Urban Navigation</a></div>
     <div class='paper-authors'>Jingyu Li*, <strong>Zhe Liu*</strong>, Dongnan Hu, Junjie Wu, Zipei Ma, Wenxiao Wu, Chao Han, Zhihui Hao, Zhikang Liu, Kun Zhan, et al.</div>
-    <div class='paper-venue'>arXiv preprint, 2026.</div>
+    <div class='paper-venue'><strong>International Conference on Learning Representations (ICLR), 2027</strong>.</div>
     <div class='paper-links'><a href="https://arxiv.org/abs/2606.15869">[Paper]</a><a href="https://github.com/LogosRoboticsGroup/Metis">[Code]</a></div>
     <div class="paper-topics" aria-label="Research areas"><span>World Models &amp; World-Action Models</span><span>Embodied Reasoning &amp; Planning</span><span>Efficient Inference &amp; Test-Time Scaling</span></div>
   </div>
@@ -385,12 +386,12 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
 
 <div class="paper-box" id="ir-sim" data-topics="reasoning" data-date-order="12">
   <div class='paper-box-image'>
-    <div class="paper-image-frame"><div class="badge">arXiv 2026</div><img src='images/irsim.png' alt="IR-SIM system workflow" loading="lazy"></div>
+    <div class="paper-image-frame"><div class="badge">ICLR 2027</div><img src='images/irsim.png' alt="IR-SIM system workflow" loading="lazy"></div>
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'><a href="https://arxiv.org/abs/2606.08729">IR-SIM: A Lightweight Skill-Native Simulator for Navigation, Learning, and Benchmarking</a></div>
     <div class='paper-authors'>Ruihua Han, Shuai Wang, Chengyang Li, Rui Gao, Xinyi Wang, <strong>Zhe Liu</strong>, Guoliang Li, Yupu Lu, Qi Hao, Jia Pan, Hengshuang Zhao</div>
-    <div class='paper-venue'>arXiv preprint, 2026.</div>
+    <div class='paper-venue'><strong>International Conference on Learning Representations (ICLR), 2027</strong>.</div>
     <div class='paper-links'><a href="https://arxiv.org/abs/2606.08729">[Paper]</a><a href="https://github.com/hanruihua/ir-sim">[Code]</a></div>
     <div class="paper-topics" aria-label="Research areas"><span>Embodied Reasoning &amp; Planning</span></div>
   </div>
@@ -398,12 +399,12 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
 
 <div class="paper-box" id="mcnav" data-topics="reasoning" data-date-order="13">
   <div class='paper-box-image'>
-    <div class="paper-image-frame"><div class="badge">arXiv 2026</div><img src='images/mcnav.png' alt="MCNav" loading="lazy"></div>
+    <div class="paper-image-frame"><div class="badge">ICLR 2027</div><img src='images/mcnav.png' alt="MCNav" loading="lazy"></div>
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'><a href="https://arxiv.org/abs/2605.19594">MCNav: Memory-Aware Dynamic Cognitive Map for Zero-shot Goal-oriented Navigation</a></div>
     <div class='paper-authors'>Jingyu Li*, <strong>Zhe Liu*</strong>, Wenxiao Wu, Li Zhang</div>
-    <div class='paper-venue'>arXiv preprint, 2026.</div>
+    <div class='paper-venue'><strong>International Conference on Learning Representations (ICLR), 2027</strong>.</div>
     <div class='paper-links'><a href="https://arxiv.org/abs/2605.19594">[Paper]</a></div>
     <div class="paper-topics" aria-label="Research areas"><span>Embodied Reasoning &amp; Planning</span></div>
   </div>
