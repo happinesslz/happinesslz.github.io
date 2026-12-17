@@ -142,7 +142,7 @@ redirect_from:
 
   <p class="publication-legend">* Equal contribution · ✉ Corresponding author · † Project leader · ‡ Equal advising</p>
 
-<div class="publication-browser"id="publication-browser">
+<div class="publication-browser" id="publication-browser">
   <div class="publication-controls" hidden>
     <div class="publication-modes" role="group" aria-label="Publication view">
       <button type="button" data-publication-mode="topic" aria-pressed="true">By research area</button>
