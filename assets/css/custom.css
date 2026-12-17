@@ -41,6 +41,45 @@
   color: #003b91;
 }
 
+.page__content .experience-list {
+  margin: 0.35rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.experience-list > li {
+  display: grid;
+  grid-template-columns: 10.5rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.2rem 1.15rem;
+  margin: 0;
+  padding: 0.65rem 0;
+}
+
+.experience-list > li + li {
+  border-top: 1px solid #ececec;
+}
+
+.experience-period {
+  color: #3b4b63;
+  font-size: 0.92em;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.experience-period small {
+  display: block;
+  font-size: 0.88em;
+  font-weight: 400;
+}
+
+.page__content .experience-details p {
+  margin: 0.12em 0 0;
+  color: #383838;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+
 .vision-figure {
   margin: 1rem 0 1.4rem;
 }
@@ -507,6 +546,14 @@
 
   .research-focus {
     grid-template-columns: 1fr;
+  }
+
+  .experience-list > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-period small {
+    display: inline;
   }
 
   .paper-box {

@@ -21,15 +21,55 @@ I have **eight years of experience in autonomous driving** and **two years in em
 
 ## Academic Qualifications
 
-- **Sep 2020 – Jun 2025** · **PhD**, School of Electronic Information and Communications, Huazhong University of Science and Technology, advised by [Prof. Xiang Bai](https://xbai.vlrlab.net/).
-- **Jun 2025 – Aug 2026** · **Postdoctoral Researcher**, Department of Computer Science, The University of Hong Kong, working with [Prof. Hengshuang Zhao](https://hszhao.github.io/).
-- **Dec 2026 – Oct 2028** (expected end) · I’m excited to rejoin [Prof. Hengshuang Zhao](https://hszhao.github.io/)’s group at **The University of Hong Kong** as a postdoctoral researcher and build on our work in **embodied intelligence**.
+<ul class="experience-list" role="list">
+  <li>
+    <div class="experience-period">Dec 2026 – Oct 2028 <small>(expected end)</small></div>
+    <div class="experience-details">
+      <strong>Postdoc</strong>, <strong>The University of Hong Kong</strong>
+      <p>I’m excited to rejoin <a href="https://hszhao.github.io/">Prof. Hengshuang Zhao</a>’s group and build on our work in <strong>embodied intelligence</strong>.</p>
+    </div>
+  </li>
+  <li>
+    <div class="experience-period">Jun 2025 – Aug 2026</div>
+    <div class="experience-details">
+      <strong>Postdoc</strong>, The University of Hong Kong
+      <p>Department of Computer Science, working with <a href="https://hszhao.github.io/">Prof. Hengshuang Zhao</a>.</p>
+    </div>
+  </li>
+  <li>
+    <div class="experience-period">Sep 2020 – Jun 2025</div>
+    <div class="experience-details">
+      <strong>PhD</strong>, Huazhong University of Science and Technology
+      <p>School of Electronic Information and Communications. Advised by <a href="https://xbai.vlrlab.net/">Prof. Xiang Bai</a>.</p>
+    </div>
+  </li>
+</ul>
 
 ## Research and Industry Experience
 
-- **Sep 2020 – Dec 2020** · Research Intern at **Huawei Noah’s Ark Lab**, where I worked on end-to-end 3D object tracking algorithms.
-- **Jan 2022 – Dec 2024** · Research Intern in **Baidu’s Vision Technology Department**, where I worked on multimodal 3D object perception for autonomous driving.
-- **Sep 2026 – Dec 2026** · I served as **Chief Scientist and Co-Founder of [SOTABOT](https://sotabot.ai/?lang=en)**, leading the development of **4D world models and the 4D data pipeline**. On **December 15, 2026**, I left SOTABOT, stepping down from all roles and ending my affiliation with the company.
+<ul class="experience-list" role="list">
+  <li>
+    <div class="experience-period">Sep 2026 – Dec 2026</div>
+    <div class="experience-details">
+      <strong>Chief Scientist and Co-Founder of <a href="https://sotabot.ai/?lang=en">SOTABOT</a></strong>
+      <p>I led the development of <strong>4D world models and the 4D data pipeline</strong>. On <strong>December 15, 2026</strong>, I left SOTABOT, stepping down from all roles and ending my affiliation with the company.</p>
+    </div>
+  </li>
+  <li>
+    <div class="experience-period">Jan 2022 – Dec 2024</div>
+    <div class="experience-details">
+      Research Intern, <strong>Baidu’s Vision Technology Department</strong>
+      <p>I worked on multimodal 3D object perception for autonomous driving.</p>
+    </div>
+  </li>
+  <li>
+    <div class="experience-period">Sep 2020 – Dec 2020</div>
+    <div class="experience-details">
+      Research Intern, <strong>Huawei Noah’s Ark Lab</strong>
+      <p>I worked on end-to-end 3D object tracking algorithms.</p>
+    </div>
+  </li>
+</ul>
 
 # Research Vision
 
