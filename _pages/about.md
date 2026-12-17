@@ -10,6 +10,8 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
+I am a postdoctoral researcher in the Department of Computer Science at The University of Hong Kong, working with Prof. [Hengshuang Zhao](https://hszhao.github.io/). I received my Ph.D. from the School of Electronic Information and Communications at Huazhong University of Science and Technology, supervised by Prof. [Xiang Bai](https://xbai.vlrlab.net/).
+
 I have **eight years of experience in autonomous driving** and **two years in embodied AI**. My current research focuses on **Physical AI** and **embodied foundation models**, spanning vision-language-action (VLA) models, world models, embodied reasoning, and efficient inference for real-world deployment.
 
 <div class="research-focus">
@@ -18,6 +20,10 @@ I have **eight years of experience in autonomous driving** and **two years in em
   <div><strong>World / World-Action Models</strong><br>Action-conditioned prediction, physics-aware modeling, simulation, and policy learning.</div>
   <div><strong>Efficient Inference</strong><br>Real-time execution, adaptive test-time computation, and action verification.</div>
 </div>
+
+**Job Market:** I am open to private conversations about research and technical leadership opportunities in embodied AI and multimodal foundation models, particularly those involving research direction, core team building, and real-world deployment.
+
+I am also interested in faculty positions at universities, where I can build an independent research group in Physical AI, mentor students, and contribute to teaching in AI and robotics. Please feel free to reach out at [happinesslzcq@gmail.com](mailto:happinesslzcq@gmail.com).
 
 ## Academic Qualifications
 
