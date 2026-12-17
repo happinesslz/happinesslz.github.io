@@ -10,8 +10,6 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a postdoctoral researcher in the Department of Computer Science at The University of Hong Kong, working with Prof. [Hengshuang Zhao](https://hszhao.github.io/). I received my Ph.D. from the School of Electronic Information and Communications at Huazhong University of Science and Technology, supervised by Prof. [Xiang Bai](https://xbai.vlrlab.net/).
-
 I have **eight years of experience in autonomous driving** and **two years in embodied AI**. My current research focuses on **Physical AI** and **embodied foundation models**, spanning vision-language-action (VLA) models, world models, embodied reasoning, and efficient inference for real-world deployment.
 
 <div class="research-focus">
@@ -24,6 +22,18 @@ I have **eight years of experience in autonomous driving** and **two years in em
 **Job Market:** I am open to private conversations about research and technical leadership opportunities in embodied AI and multimodal foundation models, particularly those involving research direction, core team building, and real-world deployment.
 
 I am also interested in faculty positions at universities, where I can build an independent research group in Physical AI, mentor students, and contribute to teaching in AI and robotics. Please feel free to reach out at [happinesslzcq@gmail.com](mailto:happinesslzcq@gmail.com).
+
+## Academic Qualifications
+
+- **Sep 2020 – Jun 2025** · **PhD**, School of Electronic Information and Communications, Huazhong University of Science and Technology, advised by [Prof. Xiang Bai](https://xbai.vlrlab.net/).
+- **Jun 2025 – Aug 2026** · **Postdoctoral Researcher**, Department of Computer Science, The University of Hong Kong, working with [Prof. Hengshuang Zhao](https://hszhao.github.io/).
+- **Dec 2026 – Oct 2028** (expected end) · I’m excited to rejoin [Prof. Hengshuang Zhao](https://hszhao.github.io/)’s group at **The University of Hong Kong** as a postdoctoral researcher and build on our work in **embodied intelligence**.
+
+## Research and Industry Experience
+
+- **Sep 2020 – Dec 2020** · Research Intern at **Huawei Noah’s Ark Lab**, where I worked on end-to-end 3D object tracking algorithms.
+- **Jan 2022 – Dec 2024** · Research Intern in **Baidu’s Vision Technology Department**, where I worked on multimodal 3D object perception for autonomous driving.
+- **Sep 2026 – Dec 2026** · I served as **Chief Scientist and Co-Founder of [SOTABOT](https://sotabot.ai/?lang=en)**, leading the development of **4D world models and the 4D data pipeline**. On **December 15, 2026**, I left SOTABOT, stepping down from all roles and ending my affiliation with the company.
 
 # Research Vision
 
