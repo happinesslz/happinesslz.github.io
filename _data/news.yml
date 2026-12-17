@@ -1,0 +1,105 @@
+- date: Dec 2026
+  text: >-
+    🚀 [SdLIP](#sdlip) is released, using separate token sets for semantic and spatial learning within a single vision encoder.
+- date: Nov 2026
+  text: >-
+    🎉 [UniLION](#unilion) is accepted by **TPAMI 2026**.
+- date: Nov 2026
+  text: >-
+    🚀 [EgoLAM](#egolam) is released, learning latent actions from egocentric video with hand-motion supervision and separate head-motion conditioning.
+- date: Oct 2026
+  text: >-
+    🚀 [TILDE](#tilde) is released, transferring embodied foundation model capabilities to robot policies through teacher-in-the-loop distillation and autonomous recovery-data collection.
+- date: Oct 2026
+  text: >-
+    🚀 [VeriVLA](#verivla) is released, using latent world models for adaptive test-time verification of flow-based VLA actions.
+- date: Oct 2026
+  text: >-
+    🚀 [Atomic-WAM](#atomic-wam) is released, connecting task reasoning to robotic action through execution-grounded atomic-motion descriptions.
+- date: Oct 2026
+  text: >-
+    🚀 [DVD](#dvd) is released, enabling efficient MLLM-based 2D and 3D perception with dynamic vector decoding.
+- date: Sep 2026
+  text: >-
+    🚀 [PanoVLN](#panovln) is released, exploring effective panoramic vision-and-language navigation.
+- date: Sep 2026
+  text: >-
+    🎉 Six papers are accepted by **NeurIPS 2026**: [StreamPI](#streampi), [Read It Back / SpectraReward](#spectrareward) (**Spotlight ✨**), [EO-WM](#eowm), [FlowR2A](#flowr2a), [FASTER](#faster), and [SRL-MPC](#srlmpc).
+- date: Early Sep 2026
+  text: >-
+    🎉 Invited to serve as an **Area Chair (AC)** for **ICLR 2027**.
+- date: Aug 2026
+  text: >-
+    🚀 [StreamPI](https://hku-sail.github.io/StreamPI/) and [SRL-MPC](https://hanruihua.github.io/srl_mpc_project/) are released.
+- date: Jul 2026
+  text: >-
+    🚀 [Read It Back / SpectraReward](https://huangrh99.github.io/projects/SpectraReward/) is released.
+- date: Jul 2026
+  text: >-
+    🚀 [ACE-Brain-0.5](#ace-brain-05) is released.
+- date: Jun 2026
+  text: >-
+    🎉 [Visual Spatial Tuning](#visual-spatial-tuning) is accepted by **ECCV 2026**.
+- date: Jun 2026
+  text: >-
+    [EO-WM](#eowm), [FlowR2A](#flowr2a), [Metis](#metis), and [IR-SIM](#ir-sim) are released.
+- date: May 2026
+  text: >-
+    🎉 [AlphaGRPO](#alphagrpo) is accepted by **ICML 2026**.
+- date: May 2026
+  text: >-
+    [MCNav](#mcnav) and [AlphaGRPO](#alphagrpo) are released.
+- date: Mar 2026
+  text: >-
+    [FASTER](#faster) and [ACE-Brain-0](#ace-brain-0) are released.
+- date: Feb 2026
+  text: >-
+    🎉 [DrivePI](#drivepi) and [GenieDrive](#geniedrive) are accepted by **CVPR 2026**.
+- date: Jan 2026
+  text: >-
+    🎉 [GeoTeacher](#geoteacher) is accepted by **ICRA 2026**.
+- date: Dec 2025
+  text: >-
+    [DrivePI](#drivepi) and [GenieDrive](#geniedrive) are released.
+- date: Nov 2025
+  text: >-
+    [UniLION](#unilion) and [Visual Spatial Tuning](#visual-spatial-tuning) are released.
+- date: Nov 2025
+  text: >-
+    Invited to give a talk at Huawei Yinwang Intelligent Technology, with over 100 researchers attending.
+- date: Sep 2025
+  text: >-
+    🎉 [AVS-Net](https://doi.org/10.1016/j.neucom.2025.130533) appears in **Neurocomputing**.
+- date: Jun 2025
+  text: >-
+    🎉 [HybridTM](#hybridtm) is accepted by **IROS 2025** for an oral presentation.
+- date: Jun 2025
+  text: >-
+    🎉 [DAC](#dac) is accepted by **ICCV 2025**.
+- date: Mar 2025
+  text: >-
+    🎉 [An Empirical Study of Ground Segmentation for 3-D Object Detection](https://doi.org/10.1109/TITS.2025.3532436) appears in **IEEE TITS**.
+- date: Dec 2024
+  text: >-
+    🎉 [FBMNet](#fbmnet) appears in **IEEE TITS**.
+- date: Sep 2024
+  text: >-
+    🎉 [LION](#lion) is accepted by **NeurIPS 2024**.
+- date: Jul 2024
+  text: >-
+    🎉 [SEED](#seed) and [OPEN](#open) are accepted by **ECCV 2024**.
+- date: Sep 2023
+  text: >-
+    🎉 [QTNet](#qtnet) is accepted by **NeurIPS 2023**.
+- date: Jan 2023
+  text: >-
+    🎉 [DDS3D](#dds3d) is accepted by **ICRA 2023**.
+- date: Nov 2022
+  text: >-
+    🎉 [StereoDistill](#stereodistill) is accepted by **AAAI 2023** and [EPNet++](#epnet-plus-plus) is accepted by **TPAMI**.
+- date: Jul 2020
+  text: >-
+    🎉 [EPNet](#epnet) is accepted by **ECCV 2020**.
+- date: Nov 2019
+  text: >-
+    🎉 [TANet](#tanet) is accepted by **AAAI 2020** as an oral presentation.

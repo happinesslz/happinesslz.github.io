@@ -1,18 +1,18 @@
 # Homepage sections
 main:
-  - title: "About Me"
-    url: "/#about-me"
-
   - title: "News"
     url: "/#news"
+
+  - title: "Research"
+    url: "/#research-vision"
+
+  - title: "Experience"
+    url: "/#experience"
 
   - title: "Publications"
     url: "/#publications"
 
-  - title: "Research Vision"
-    url: "/#research-vision"
-
-  - title: "Professional Service"
+  - title: "Service"
     url: "/#professional-service"
 
   - title: "Collaborations"

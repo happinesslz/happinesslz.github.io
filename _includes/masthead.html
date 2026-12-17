@@ -1,3 +1,15 @@
+{% if page.homepage %}
+<header class="home-masthead">
+  <nav class="home-nav" aria-label="Main navigation">
+    <a class="home-brand" href="#about-me">{{ site.author.name | split: " | " | first }}</a>
+    <ul class="home-nav-links" role="list">
+      {% for link in site.data.navigation.main %}
+        <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </nav>
+</header>
+{% else %}
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
@@ -14,3 +26,4 @@
     </div>
   </div>
 </div>
+{% endif %}

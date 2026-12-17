@@ -1,3 +1,3 @@
-<script src="assets/js/main.min.js"></script>
+{% unless page.homepage %}<script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>{% endunless %}
 
 {% include analytics.html %}

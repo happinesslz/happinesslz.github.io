@@ -37,7 +37,7 @@
       visible.forEach(function (card) { flatPapers.appendChild(card.element); });
       var group = groups.find(function (item) { return item.dataset.topic === topic; });
       root.querySelector(".publication-flat-title").textContent = group
-        ? group.querySelector("h2").firstChild.textContent.trim()
+        ? group.querySelector(".publication-group-heading h3").firstChild.textContent.trim()
         : "Publications by Date";
       root.querySelector(".publication-flat-description").textContent = mode === "date"
         ? "Latest publications first."
@@ -89,7 +89,7 @@
   render();
   root.querySelector(".publication-controls").hidden = false;
   window.addEventListener("hashchange", revealHashTarget);
-  // Reveal before the theme's smooth-scroll handler measures the target position.
+  // Reveal the target before the browser follows an in-page link.
   document.addEventListener("click", function (event) {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     var link = event.target.closest("a[href^='#']");
