@@ -79,14 +79,6 @@ I have **eight years of experience in autonomous driving** and **two years in em
 
 I am also interested in faculty positions at universities, where I can build an independent research group in Physical AI, mentor students, and contribute to teaching in AI and robotics. Please feel free to reach out at [happinesslzcq@gmail.com](mailto:happinesslzcq@gmail.com).
 
-# Research Vision
-
-My long-term goal is to build general-purpose embodied intelligence systems that integrate data, models, simulation, evaluation, and deployment. The current blueprint is organized around embodied data engines, embodied foundation models, 4D world models and simulation, efficient streaming inference, and an intelligent robotic OS for manipulation, navigation, autonomous driving, and cross-embodiment deployment.
-
-<div class="vision-figure">
-  <img src="Our_embodied_system.png" alt="Embodied intelligence system overview">
-</div>
-
 # News
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
@@ -128,6 +120,14 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 - **Jul 2020:** 🎉 [EPNet](#epnet) is accepted by **ECCV 2020**.
 - **Nov 2019:** 🎉 [TANet](#tanet) is accepted by **AAAI 2020** as an oral presentation.
 
+</div>
+
+# Research Vision
+
+My long-term goal is to build general-purpose embodied intelligence systems that integrate data, models, simulation, evaluation, and deployment. The current blueprint is organized around embodied data engines, embodied foundation models, 4D world models and simulation, efficient streaming inference, and an intelligent robotic OS for manipulation, navigation, autonomous driving, and cross-embodiment deployment.
+
+<div class="vision-figure">
+  <img src="Our_embodied_system.png" alt="Embodied intelligence system overview">
 </div>
 
 # Publications
