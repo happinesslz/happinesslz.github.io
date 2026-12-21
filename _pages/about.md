@@ -47,7 +47,7 @@ I have **eight years of experience in autonomous driving** and **two years in em
   </li>
 </ul>
 
-## Research and Industry Experience
+## Industry Experience
 
 <ul class="experience-list" role="list">
   <li>
