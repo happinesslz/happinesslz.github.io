@@ -61,7 +61,7 @@ I have **eight years of experience in autonomous driving** and **two years in em
     <div class="experience-period">Jan 2022 – Dec 2024</div>
     <div class="experience-details">
       Research Intern, <strong>Baidu’s Vision Technology Department</strong>
-      <p>I worked on multimodal 3D object perception for autonomous driving.</p>
+      <p>I worked with Xiaoqing Ye and <a href="https://jingdongwang2017.github.io/">Jingdong Wang</a> on multimodal 3D object perception for autonomous driving.</p>
     </div>
   </li>
   <li>
