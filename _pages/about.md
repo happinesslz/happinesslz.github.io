@@ -403,7 +403,7 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
   </div>
   <div class='paper-box-text'>
     <div class='paper-title'><a href="https://arxiv.org/abs/2605.19594">MCNav: Memory-Aware Dynamic Cognitive Map for Zero-shot Goal-oriented Navigation</a></div>
-    <div class='paper-authors'>Jingyu Li*, <strong>Zhe Liu*</strong>, Wenxiao Wu, Li Zhang</div>
+    <div class='paper-authors'>Jingyu Li, <strong>Zhe Liu</strong>, Wenxiao Wu, Li Zhang</div>
     <div class='paper-venue'><strong>International Conference on Learning Representations (ICLR), 2027</strong>.</div>
     <div class='paper-links'><a href="https://arxiv.org/abs/2605.19594">[Paper]</a></div>
     <div class="paper-topics" aria-label="Research areas"><span>Embodied Reasoning &amp; Planning</span></div>
