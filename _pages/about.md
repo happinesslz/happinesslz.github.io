@@ -83,6 +83,7 @@ I am also interested in faculty positions at universities, where I can build an 
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
+- **Dec 2026:** 🎉 My PhD dissertation received a **[CSIG Outstanding Doctoral Dissertation Nomination](https://www.csig.org.cn/21/202612/61153.html)**, one of only ten nationwide.
 - **Dec 2026:** 🎉 Six of our papers have been accepted to **ICLR 2027** — [Metis](#metis), DreamChaser, [MCNav](#mcnav), MemAff, [IR-SIM](#ir-sim), and PhysDrive.
 - **Dec 2026:** 🚀 [SdLIP](#sdlip) is released, using separate token sets for semantic and spatial learning within a single vision encoder.
 - **Nov 2026:** 🎉 [UniLION](#unilion) is accepted by **TPAMI 2026**.
@@ -132,7 +133,7 @@ My long-term goal is to build general-purpose embodied intelligence systems that
 
 # Publications
 
-My papers have appeared in venues including **TPAMI**, **TIP**, **CVPR**, **ICCV**, **ECCV**, **NeurIPS**, **ICML**, **AAAI**, **IROS**, **TITS**, and **ICRA**. As of December 14, 2026, [Google Scholar](https://scholar.google.com/citations?hl=en&user=yprv7EsAAAAJ&view_op=list_works&sortby=pubdate) lists 46 works and reports 2,823 citations, an h-index of 20, and an i10-index of 25.
+My papers have appeared in venues including **TPAMI**, **TIP**, **CVPR**, **ICCV**, **ECCV**, **NeurIPS**, **ICML**, **AAAI**, **IROS**, **TITS**, and **ICRA**. As of January 2, 2027, [Google Scholar](https://scholar.google.com/citations?hl=en&user=yprv7EsAAAAJ&view_op=list_works&sortby=pubdate) lists 46 works and reports 2,905 citations, an h-index of 20, and an i10-index of 25.
 
 Selected publications and recent arXiv preprints are listed below. [Full publication list on Google Scholar](https://scholar.google.com/citations?hl=en&user=yprv7EsAAAAJ&view_op=list_works&sortby=pubdate).
 
