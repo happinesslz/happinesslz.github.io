@@ -119,7 +119,9 @@ I am also interested in faculty positions at universities, where I can build an 
 - **Jan 2023:** 🎉 [DDS3D](#dds3d) is accepted by **ICRA 2023**.
 - **Nov 2022:** 🎉 [StereoDistill](#stereodistill) is accepted by **AAAI 2023** and [EPNet++](#epnet-plus-plus) is accepted by **TPAMI**.
 - **Jul 2020:** 🎉 [EPNet](#epnet) is accepted by **ECCV 2020**.
+- **Spring 2020:** 🎉 I received the **NavInfo Scholarship** (top 3 of 300+).
 - **Nov 2019:** 🎉 [TANet](#tanet) is accepted by **AAAI 2020** as an oral presentation.
+- **Fall 2019:** 🎉 I received the **National Scholarship for Master’s Students** at HUST’s School of Artificial Intelligence and Automation.
 
 </div>
 
@@ -747,6 +749,12 @@ Selected publications and recent arXiv preprints are listed below. [Full publica
 </div>
 
 <script src="{{ "/assets/js/publications.js" | relative_url }}" defer></script>
+
+# Honors and Awards
+
+- Dec 2026 · **[CSIG Outstanding Doctoral Dissertation Nomination](https://www.csig.org.cn/21/202612/61153.html)** (one of ten nationwide).
+- Spring 2020 · **NavInfo Scholarship** <strong class="award-rank">(Top 3 of 300+)</strong>.
+- Fall 2019 · **National Scholarship for Master’s Students**, School of Artificial Intelligence and Automation, HUST.
 
 # Professional Service
 
